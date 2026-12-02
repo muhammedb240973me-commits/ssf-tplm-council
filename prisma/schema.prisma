@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Councilor {
+  id           String    @id @default(cuid())
+  name         String
+  mobile       String    @unique
+  membershipId String?   @unique
+  sector       String
+  unit         String
+  position     String    @default("Councilor")
+  isCheckedIn  Boolean   @default(false)
+  checkedInAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model PortalConfig {
+  id        String   @id @default("default")
+  mode      String   @default("PRE_REGISTRATION") // "PRE_REGISTRATION" or "EVENT_DAY"
+  updatedAt DateTime @updatedAt
+}
