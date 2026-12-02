@@ -127,7 +127,7 @@ export default function HomePage() {
 
               <div className="flex items-center justify-center lg:justify-start gap-2 font-semibold text-[#f4ca92]">
                 <MapPin className="h-4 w-4 text-[#e26d42] shrink-0" />
-                <span>Parambil Peedika</span>
+                <span>Najath, Peruvallur</span>
               </div>
             </div>
 
