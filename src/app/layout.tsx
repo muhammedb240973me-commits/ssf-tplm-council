@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "SSF Thenhippalam Division — Students' Council",
   description:
-    "04 December 2026, Friday • 10:00 AM • Parambil Peedika — Councillor Registration & Digital Pass Portal",
+    "04 December 2026, Friday • 04:00 PM • Najath, Peruvallur — Councillor Registration & Digital Pass Portal",
   icons: {
     icon: "/jeevithamavuka.png",
     shortcut: "/jeevithamavuka.png",
