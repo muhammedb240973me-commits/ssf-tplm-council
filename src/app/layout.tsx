@@ -13,13 +13,47 @@ const cooperFallback = Fraunces({
   variable: "--font-cooper-fallback",
 });
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
+  ? process.env.NEXT_PUBLIC_SITE_URL
+  : process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : process.env.VERCEL_URL
+  ? `https://${process.env.VERCEL_URL}`
+  : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "SSF Thenhippalam Division — Students' Council",
-  description: "Councillor Registration and Check-in Portal",
+  description:
+    "04 December 2026, Friday • 10:00 AM • Parambil Peedika — Councillor Registration & Digital Pass Portal",
   icons: {
-    icon: "/poster.jpg",
-    shortcut: "/poster.jpg",
-    apple: "/poster.jpg",
+    icon: "/jeevithamavuka.png",
+    shortcut: "/jeevithamavuka.png",
+    apple: "/jeevithamavuka.png",
+  },
+  openGraph: {
+    title: "SSF Thenhippalam Division — Students' Council",
+    description:
+      "04 December 2026, Friday • 10:00 AM • Parambil Peedika — Councillor Registration & Digital Pass Portal",
+    url: siteUrl,
+    siteName: "SSF Thenhippalam Division",
+    images: [
+      {
+        url: "/poster.jpg",
+        width: 1080,
+        height: 1200,
+        alt: "SSF Thenhippalam Division Students' Council",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SSF Thenhippalam Division — Students' Council",
+    description:
+      "04 December 2026, Friday • 10:00 AM • Parambil Peedika",
+    images: ["/poster.jpg"],
   },
 };
 
