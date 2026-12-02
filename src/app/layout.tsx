@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   description: "Councillor Registration and Check-in Portal",
   icons: {
     icon: "/jeevithamavuka.png",
-    shortcut: "/jeevithamavuka.png",
-    apple: "/jeevithamavuka.png",
+    shortcut: "/poster.jpg",
+    apple: "/poster.jpg",
   },
 };
 
