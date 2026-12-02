@@ -144,7 +144,7 @@ export default function AdminAnalyticsPage() {
         : "• No registrations recorded yet.";
 
     const message = [
-      `*SSF Thenhippalam Division*`
+      `*SSF Thenhippalam Division*`,
       `*Students' Council*`,
       `📝 *Registration Status Update*`,
       ``,
