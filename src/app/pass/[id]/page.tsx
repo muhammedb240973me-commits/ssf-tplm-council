@@ -72,7 +72,9 @@ export default function DigitalPassPage() {
       link.click();
     } catch (err) {
       console.error("Ticket image download failed:", err);
-      alert("Unable to generate ticket image. Please take a screenshot or try again.");
+      alert(
+        "Unable to generate ticket image. Please take a screenshot or try again."
+      );
     } finally {
       setDownloading(false);
     }
@@ -121,10 +123,10 @@ export default function DigitalPassPage() {
             <h1 className="text-lg font-bold">Pass Not Found</h1>
             <p className="text-sm text-white/70">{error}</p>
             <Link
-              href="/#pass-lookup"
+              href="/"
               className="inline-block rounded-xl bg-gradient-to-r from-[#e26d42] to-[#f3c48b] text-black font-bold text-sm px-5 py-2.5"
             >
-              Try Another Mobile Number
+              Go Back
             </Link>
           </div>
         )}
@@ -153,7 +155,7 @@ export default function DigitalPassPage() {
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-white/60 mt-1.5">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3 text-[#ea9663]" />
-                      04 Dec 2026, Friday
+                      04 December 2026
                     </span>
                     <span className="inline-flex items-center gap-1 text-[#f4ca92] font-semibold">
                       <MapPin className="h-3 w-3 text-[#e26d42]" />
@@ -216,57 +218,56 @@ export default function DigitalPassPage() {
                     </p>
                   </div>
 
-                <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wider text-white/45">
-                      Sector
-                    </p>
-                    <p className="text-sm font-semibold text-white/95 mt-0.5">
-                      {pass.sector}
-                    </p>
+                  <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
+                    <div>
+                      <p className="text-[10px] uppercase tracking-wider text-white/45">
+                        Sector
+                      </p>
+                      <p className="text-sm font-semibold text-white/95 mt-0.5">
+                        {pass.sector}
+                      </p>
+                    </div>
+
+                    <div>
+                      <p className="text-[10px] uppercase tracking-wider text-white/45">
+                        Unit
+                      </p>
+                      <p className="text-sm font-semibold text-white/95 mt-0.5">
+                        {pass.unit}
+                      </p>
+                    </div>
                   </div>
 
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wider text-white/45">
-                      Unit
-                    </p>
-                    <p className="text-sm font-semibold text-white/95 mt-0.5">
-                      {pass.unit}
-                    </p>
-                  </div>
-                </div>
+                  <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
+                    <div>
+                      <p className="text-[10px] uppercase tracking-wider text-white/45">
+                        Designation
+                      </p>
+                      <p className="text-sm font-semibold text-[#f4ca92] mt-0.5">
+                        {pass.position}
+                      </p>
+                    </div>
 
-                <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/10">
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wider text-white/45">
-                      Designation
-                    </p>
-                    <p className="text-sm font-semibold text-[#f4ca92] mt-0.5">
-                      {pass.position}
-                    </p>
+                    <div>
+                      <p className="text-[10px] uppercase tracking-wider text-white/45">
+                        Mobile
+                      </p>
+                      <p className="text-xs font-mono text-white/80 mt-0.5">
+                        {pass.mobile}
+                      </p>
+                    </div>
                   </div>
 
-                  <div>
-                    <p className="text-[10px] uppercase tracking-wider text-white/45">
-                      Mobile
-                    </p>
-                    <p className="text-xs font-mono text-white/80 mt-0.5">
-                      {pass.mobile}
-                    </p>
-                  </div>
-                </div>
-
-                    {pass.membershipId && (
-                      <div>
-                        <p className="text-[10px] uppercase tracking-wider text-white/45">
-                          Pass ID
-                        </p>
-                        <p className="text-xs font-mono text-white/80 mt-0.5">
-                          {pass.membershipId}
-                        </p>
-                      </div>
-                    )}
-                  </div>
+                  {pass.membershipId && (
+                    <div className="pt-2 border-t border-white/10 flex items-center justify-between">
+                      <span className="text-[10px] uppercase tracking-wider text-white/45">
+                        Pass ID
+                      </span>
+                      <span className="text-xs font-mono text-white/80">
+                        {pass.membershipId}
+                      </span>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>
@@ -297,7 +298,7 @@ export default function DigitalPassPage() {
       {/* Footer */}
       <footer className="max-w-md w-full mx-auto text-center text-[11px] text-white/40">
         <span className="font-cooper text-white/70">SSF</span> Thenhippalam Division
-        Students&apos; Council
+        Committee
       </footer>
     </div>
   );
