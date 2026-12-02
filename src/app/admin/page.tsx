@@ -144,13 +144,17 @@ export default function AdminAnalyticsPage() {
         : "• No registrations recorded yet.";
 
     const message = [
-      `*SSF Division Students' Council*`,
+      `*SSF Thenhippalam Division*`
+      `*Students' Council*`,
       `📝 *Registration Status Update*`,
       ``,
       `👥 *Total Registered:* ${stats.total}`,
       ``,
       `*Sector-wise Registrations:*`,
       sectorLines,
+      ``,
+      ``,
+      `© SSF Thenhippalam Division`,
     ].join("\n");
 
     window.open(
@@ -175,7 +179,8 @@ export default function AdminAnalyticsPage() {
         : "• No records available yet.";
 
     const message = [
-      `*SSF Division Students' Council*`,
+      `*SSF Thenhippalam Division*`,
+      `*Students' Council*`,
       `📊 *Live Check-in Statistics*`,
       ``,
       `✅ *Total Checked In:* ${stats.checkedIn} / ${stats.total} (${stats.percentage}%)`,
@@ -183,6 +188,9 @@ export default function AdminAnalyticsPage() {
       ``,
       `*Sector-wise Check-in Status:*`,
       sectorLines,
+      ``,
+      ``,
+      `© SSF Thenhippalam Division`,
     ].join("\n");
 
     window.open(
