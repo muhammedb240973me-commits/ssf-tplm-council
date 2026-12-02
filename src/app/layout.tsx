@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SSF Thenhippalam Division — Students' Council",
     description:
-      "04 December 2026, Friday • 10:00 AM • Parambil Peedika",
+      "04 December 2026, Friday • 04:00 PM • Najath, Peruvallur",
     images: ["/poster.jpg"],
   },
 };
