@@ -150,12 +150,12 @@ export default function HomePage() {
 
               <div className="inline-flex items-center gap-2 rounded-xl bg-[#032347]/65 border border-white/20 px-3.5 py-2 font-semibold text-white">
                 <Clock className="h-4 w-4 text-[#C8D82D] shrink-0" />
-                <span>10:00 AM</span>
+                <span>04:00 PM</span>
               </div>
 
               <div className="inline-flex items-center gap-2 rounded-xl bg-[#032347]/65 border border-white/20 px-3.5 py-2 font-bold text-[#C8D82D]">
                 <MapPin className="h-4 w-4 text-[#C8D82D] shrink-0" />
-                <span>Parambil Peedika</span>
+                <span>Najath, Peruvallur</span>
               </div>
             </div>
           </div>

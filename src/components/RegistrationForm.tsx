@@ -91,7 +91,7 @@ export default function RegistrationForm({
       </div>
 
       <h2 className="text-xl sm:text-2xl font-bold text-center text-white">
-        Councilor Registration
+        Councillor Registration
       </h2>
       <p className="text-xs sm:text-sm text-[#DCEBFA]/75 text-center mt-1.5">
         {redirectNotice

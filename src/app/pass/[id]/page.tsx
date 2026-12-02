@@ -157,11 +157,11 @@ export default function DigitalPassPage() {
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="h-3 w-3 text-[#C8D82D]" />
-                      10:00 AM
+                      04:00 PM
                     </span>
                     <span className="inline-flex items-center gap-1 text-[#C8D82D] font-bold">
                       <MapPin className="h-3 w-3 text-[#C8D82D]" />
-                      Parambil Peedika
+                      Najath, Peruvallur
                     </span>
                   </div>
                 </div>
@@ -243,7 +243,7 @@ export default function DigitalPassPage() {
                   <div className="grid grid-cols-2 gap-3 pt-2 border-t border-white/15">
                     <div>
                       <p className="text-[10px] uppercase tracking-wider text-[#DCEBFA]/60">
-                        Position
+                        Designation
                       </p>
                       <p className="text-sm font-bold text-[#C8D82D] mt-0.5">
                         {pass.position}
