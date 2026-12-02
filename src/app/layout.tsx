@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: "SSF Thenhippalam Division — Students' Council",
   description: "Councillor Registration and Check-in Portal",
   icons: {
-    icon: "/jeevithamavuka.png",
+    icon: "/poster.jpg",
     shortcut: "/poster.jpg",
     apple: "/poster.jpg",
   },
